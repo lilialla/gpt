@@ -1,0 +1,122 @@
+[
+  {
+    "country": "美国",
+    "lat": 37.0902,
+    "lng": -95.7129,
+    "models": 18,
+    "intensity": "high",
+    "providers": ["OpenAI", "Anthropic", "Google", "Meta"],
+    "industries": ["企业软件", "创意设计", "开发者平台"],
+    "highlights": "广泛的 API 生态、领先的多模态、严格安全评估与政策讨论", 
+    "summary": "基础模型发布节奏快，工具链与安全评估体系成熟，AI 助手进入办公与编程主流。",
+    "tags": ["多模态", "安全合规", "超大参数"]
+  },
+  {
+    "country": "中国",
+    "lat": 35.8617,
+    "lng": 104.1954,
+    "models": 16,
+    "intensity": "high",
+    "providers": ["百度文心", "阿里通义", "字节豆包", "智谱 GLM"],
+    "industries": ["政务与城市", "电商与营销", "制造业"],
+    "highlights": "国家标准与算力集群建设并行，企业应用落地速度快，开放平台支持插件生态",
+    "summary": "通用大模型迭代频繁，垂直场景与多语言能力提升，政策与算力布局完善。",
+    "tags": ["中文优势", "插件生态", "行业模型"]
+  },
+  {
+    "country": "英国",
+    "lat": 55.3781,
+    "lng": -3.4360,
+    "models": 7,
+    "intensity": "mid",
+    "providers": ["DeepMind", "Aleph Alpha"],
+    "industries": ["科学研究", "金融", "公共服务"],
+    "highlights": "AI 安全峰会带动监管框架，科研与公共部门试点探索活跃",
+    "summary": "以研究驱动的模型突破与安全政策讨论并行，实验室与金融科技结合紧密。",
+    "tags": ["安全政策", "科研驱动", "开放数据"]
+  },
+  {
+    "country": "加拿大",
+    "lat": 56.1304,
+    "lng": -106.3468,
+    "models": 5,
+    "intensity": "mid",
+    "providers": ["Cohere", "Mila"],
+    "industries": ["云服务", "教育", "机器人"],
+    "highlights": "政府资助的 AI 集群，企业与学术合作紧密，强调负责任 AI",
+    "summary": "中型模型与嵌入服务广泛用于多语言和搜索，政策关注透明与可解释性。",
+    "tags": ["多语言", "负责任AI", "检索增强"]
+  },
+  {
+    "country": "印度",
+    "lat": 20.5937,
+    "lng": 78.9629,
+    "models": 6,
+    "intensity": "mid",
+    "providers": ["Sarvam", "Krutrim", "印度政府开源"],
+    "industries": ["客服", "教育", "公共服务"],
+    "highlights": "聚焦本地语言覆盖与低成本推理，政府推动开放数据集",
+    "summary": "多语种助理面向中小企业与政府服务，强调成本效率与本地化。",
+    "tags": ["本地语言", "成本优化", "开源"]
+  },
+  {
+    "country": "日本",
+    "lat": 36.2048,
+    "lng": 138.2529,
+    "models": 5,
+    "intensity": "mid",
+    "providers": ["NEC", "NTT", "Rakuten"] ,
+    "industries": ["制造", "游戏娱乐", "金融"],
+    "highlights": "专注日语精度与企业数据安全，政府与企业联合评测",
+    "summary": "商业化落地强调合规与安全，行业伙伴生态逐步扩大。",
+    "tags": ["日语优化", "企业安全", "行业评测"]
+  },
+  {
+    "country": "韩国",
+    "lat": 35.9078,
+    "lng": 127.7669,
+    "models": 4,
+    "intensity": "mid",
+    "providers": ["Naver HyperCLOVA", "Kakao"],
+    "industries": ["搜索与内容", "电商", "游戏"],
+    "highlights": "韩语理解与生成领先，内容审核与版权保护流程成熟",
+    "summary": "以本地语言和内容平台为核心的模型生态，面向创作者与商业客户。",
+    "tags": ["韩语", "内容平台", "版权治理"]
+  },
+  {
+    "country": "德国",
+    "lat": 51.1657,
+    "lng": 10.4515,
+    "models": 4,
+    "intensity": "low",
+    "providers": ["Aleph Alpha", "SAP"],
+    "industries": ["工业软件", "汽车", "公共部门"],
+    "highlights": "强调隐私与主权云，企业场景结合工业数据",
+    "summary": "中型模型与可控推理被用于工业与政府，关注欧洲合规框架。",
+    "tags": ["合规", "工业数据", "主权云"]
+  },
+  {
+    "country": "法国",
+    "lat": 46.2276,
+    "lng": 2.2137,
+    "models": 4,
+    "intensity": "low",
+    "providers": ["Mistral", "Hugging Face"],
+    "industries": ["开放模型", "企业助手", "SaaS"],
+    "highlights": "开源生态与推理优化推动中小模型流行",
+    "summary": "以开源和高效推理为特点，企业可快速集成文本与多语言能力。",
+    "tags": ["开源", "高效推理", "欧盟合规"]
+  },
+  {
+    "country": "阿联酋",
+    "lat": 23.4241,
+    "lng": 53.8478,
+    "models": 3,
+    "intensity": "low",
+    "providers": ["Falcon", "技术创新研究院"],
+    "industries": ["政府服务", "能源", "教育"],
+    "highlights": "主权模型战略与开放权重共享，推动中东 AI 能力输出",
+    "summary": "Falcon 系列带动区域开放模型生态，政府服务与教育场景积极试点。",
+    "tags": ["主权模型", "开放权重", "区域枢纽"]
+  }
+]
